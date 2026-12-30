@@ -1,0 +1,24 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyRecipeBook", "MyRecipeBook\MyRecipeBook.csproj", "{8EE46085-8742-4503-9C3E-75CB950C37DA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Testes", "Testes", "{A52743CA-C269-43C2-B564-1AE559CEFA24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyRecipeBook.Api", "MyRecipeBook\src\MyRecipeBook.Api\MyRecipeBook.Api.csproj", "{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8EE46085-8742-4503-9C3E-75CB950C37DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EE46085-8742-4503-9C3E-75CB950C37DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EE46085-8742-4503-9C3E-75CB950C37DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EE46085-8742-4503-9C3E-75CB950C37DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
