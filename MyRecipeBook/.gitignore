@@ -1,0 +1,17 @@
+# Build output
+**/bin/
+**/obj/
+
+# IDE and local machine files
+.idea/
+.vs/
+.vscode/
+.DS_Store
+
+# User-specific settings
+*.user
+*.suo
+
+# Local secrets
+appsettings.Local.json
+appsettings.*.Local.json
