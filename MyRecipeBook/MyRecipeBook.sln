@@ -1,0 +1,59 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Testes", "Testes", "{A52743CA-C269-43C2-B564-1AE559CEFA24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyRecipeBook.Api", "src\Backend\MyRecipeBook.Api\MyRecipeBook.Api.csproj", "{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Backend", "Backend", "{EFFD6F99-7228-4288-820F-36B71EEA3828}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{AF89E76F-30F4-48AA-825C-D90C905D47D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyRecipeBook.Application", "src\Backend\MyRecipeBook.Application\MyRecipeBook.Application.csproj", "{A2C9DEA8-6ED3-418E-9E4F-922FC62A86E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyRecipeBook.Domain", "src\Backend\MyRecipeBook.Domain\MyRecipeBook.Domain.csproj", "{33177406-4AC6-4796-9848-4BE403112C72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyRecipeBook.Infrastructure", "src\Backend\MyRecipeBook.Infrastructure\MyRecipeBook.Infrastructure.csproj", "{DD3830F7-7565-4051-B37E-27D0F364EA84}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyRecipeBook.Communication", "src\Shared\MyRecipeBook.Communication\MyRecipeBook.Communication.csproj", "{B89B86ED-0940-4340-8ABC-7D88B335F5AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyRecipeBook.Exception", "src\Shared\MyRecipeBook.Exception\MyRecipeBook.Exception.csproj", "{1B67C2AE-AA0F-44AD-8AA4-FF6FEFAE0F8E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2C9DEA8-6ED3-418E-9E4F-922FC62A86E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2C9DEA8-6ED3-418E-9E4F-922FC62A86E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2C9DEA8-6ED3-418E-9E4F-922FC62A86E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2C9DEA8-6ED3-418E-9E4F-922FC62A86E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33177406-4AC6-4796-9848-4BE403112C72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33177406-4AC6-4796-9848-4BE403112C72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33177406-4AC6-4796-9848-4BE403112C72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33177406-4AC6-4796-9848-4BE403112C72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DD3830F7-7565-4051-B37E-27D0F364EA84}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD3830F7-7565-4051-B37E-27D0F364EA84}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD3830F7-7565-4051-B37E-27D0F364EA84}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD3830F7-7565-4051-B37E-27D0F364EA84}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B89B86ED-0940-4340-8ABC-7D88B335F5AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B89B86ED-0940-4340-8ABC-7D88B335F5AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B89B86ED-0940-4340-8ABC-7D88B335F5AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B89B86ED-0940-4340-8ABC-7D88B335F5AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B67C2AE-AA0F-44AD-8AA4-FF6FEFAE0F8E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B67C2AE-AA0F-44AD-8AA4-FF6FEFAE0F8E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B67C2AE-AA0F-44AD-8AA4-FF6FEFAE0F8E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B67C2AE-AA0F-44AD-8AA4-FF6FEFAE0F8E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A2C9DEA8-6ED3-418E-9E4F-922FC62A86E4} = {EFFD6F99-7228-4288-820F-36B71EEA3828}
+		{33177406-4AC6-4796-9848-4BE403112C72} = {EFFD6F99-7228-4288-820F-36B71EEA3828}
+		{DD3830F7-7565-4051-B37E-27D0F364EA84} = {EFFD6F99-7228-4288-820F-36B71EEA3828}
+		{8F2B7361-0DCB-4A3C-B495-1B03D1FD18CA} = {EFFD6F99-7228-4288-820F-36B71EEA3828}
+		{B89B86ED-0940-4340-8ABC-7D88B335F5AF} = {AF89E76F-30F4-48AA-825C-D90C905D47D0}
+		{1B67C2AE-AA0F-44AD-8AA4-FF6FEFAE0F8E} = {AF89E76F-30F4-48AA-825C-D90C905D47D0}
+	EndGlobalSection
+EndGlobal
